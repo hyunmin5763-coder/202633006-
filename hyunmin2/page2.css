@@ -1,0 +1,27 @@
+body {
+ font-family: '맑은고딕', sans-serif;
+ background-color: #f0f8ff;
+ padding: 40px;
+}
+h1 {
+ color: #333;
+}
+.welcome {
+ margin-top: 10px;
+ font-weight: bold;
+ font-size: 18px;
+ color: #007acc;
+}
+button {
+ margin-top: 20px;
+ padding: 10px 20px;
+ background-color: #007acc;
+ color: white;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+ font-size: 15px;
+}
+button:hover {
+ background-color: #005fa3;
+}

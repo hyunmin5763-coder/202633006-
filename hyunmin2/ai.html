@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, 
+initial-scale=1.0">
+ <title>GPT 연동기능구현</title>
+ <link rel="stylesheet" href="css/ai.css">
+</head>
+<body>
+ <div class="container">
+  <h1>GPT 연동기능구현</h1>
+  <p class="desc">질문을입력하면GPT가답변을생성합니다.  
+    </p>
+  <textarea id="userInput" placeholder="질문을
+입력하세요."> </textarea>
+  <div class="button-wrap">
+   <button onclick="sendToGPT()">GPT에게보내기</button>
+  </div>
+  <h3>GPT 응답</h3>
+  <div id="gptResponse" class="response-box">아직응답이
+없습니다.</div>
+ </div>
+ <script src="ai.js"></script>
+</body>
+</html>

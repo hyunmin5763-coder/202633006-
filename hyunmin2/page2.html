@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <title>회원전용페이지</title>
+ <!-- 스타일적용-->
+<link rel="stylesheet" href="page2.css">
+ <!-- Firebase SDK -->
+ <script 
+src="https://www.gstatic.com/firebasejs/9.22.2/firebase-
+app-compat.js"></script>
+ <script 
+src="https://www.gstatic.com/firebasejs/9.22.2/firebase-
+auth-compat.js"></script>
+ <!-- Firebase 설정-->
+<script src="firebase-config.js"></script>
+</head>
+<body>
+<h1>회원전용페이지</h1>
+<!-- 사용자정보출력-->
+<p id="welcome-msg">로딩중...</p>
+<!-- 로그아웃버튼-->
+<button onclick="logout()">로그아웃</button>
+<!-- JS 파일연결-->
+<script src="page2.js"></script>
+</body>
+</html>
